@@ -1,0 +1,32 @@
+---
+title: "How digital communication interventions can better achieve their goals"
+aliases:
+  - designing-interventions.html
+---
+
+::: {.lede}
+What platform-level corrections accomplish, and what the first three questions imply for interventions in cancer prevention.
+:::
+
+Every digital communication intervention enters an ecology it did not create. Whether it achieves its goals depends on what is already circulating, who it reaches, and how it is received. The first three lines of my research supply that understanding. This fourth line asks what it implies for interventions, beginning with the ones platforms already run.
+
+## Platform-level correction
+
+Fact-checking and crowd-sourced correction are the most widespread digital interventions against health misinformation. This work asks how well they work: how fact-checks spread relative to the myths they debunk, and what Twitter's Birdwatch (now Community Notes) accomplished as a community-based fact-checking system.
+
+- Croston M., Harris J. (2025). *The spread of fact-checks and the myths they debunk on Twitter: A case study of the graphene oxide myth during the COVID-19 pandemic.* JMIR Preprints. Preprint.
+- Croston M. (2022). *Twitter's Birdwatch: A case study of crowd-sourced and community-based fact-checking.* Community Informatics Research Network Conference.
+
+## Next: interventions for cancer prevention
+
+The next stage of my work is to design and test digital communication interventions for cancer prevention, where the behaviors at stake (tobacco and vaping, alcohol, HPV vaccination, screening) are shaped by what people encounter and from whom. The questions that follow from my ecology and engagement work include:
+
+- **Message placement.** Placing prevention and screening messages across the channels people actually use, including social media, search, and large language models, informed by who is where.
+- **Message design.** Designing peer-to-peer health messages for social platforms that are accurate, culturally resonant, and more likely to spread than the misinformation they compete with.
+- **Correction.** Understanding when and for whom corrections work, and how they could work better.
+
+## Across the cancer continuum
+
+Over time I aim to extend this work beyond prevention to diagnosis, treatment, and survivorship, where communication needs are different but no less shaped by inequality. Examples of the interventions I hope to develop and evaluate include using AI to render diagnoses and prognoses in language matched to a patient's health literacy, and responsive simulations that let people rehearse difficult conversations, such as disclosing a BRCA mutation to relatives.
+
+I also aim to make this work increasingly community-engaged, building on collaborative methods such as participatory action research that I have contributed to as a co-author.

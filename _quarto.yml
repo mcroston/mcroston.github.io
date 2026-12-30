@@ -7,7 +7,7 @@ project:
 website:
   title: "Merriah Croston"
   site-url: https://mcroston.github.io
-  description: "Merriah Croston studies how communication environments shape health beliefs and behaviors, and how to design communication interventions for the people who bear the burden of communication inequalities."
+  description: "Merriah Croston studies how communication ecologies shape health, and for whom: what they look like, how people engage with them, how the two shape health knowledge, beliefs, and behaviors, and how digital communication interventions can better achieve their goals."
   favicon: images/favicon.png
   open-graph: true
   navbar:

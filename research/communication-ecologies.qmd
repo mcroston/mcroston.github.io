@@ -1,0 +1,31 @@
+---
+title: "What communication ecologies look like"
+aliases:
+  - mapping-communication-environments.html
+---
+
+::: {.lede}
+What health information and misinformation circulates, through which sources, and how it moves.
+:::
+
+A communication ecology is the web of people, environments, and interactions that supplies health information, filters it, and lends it credibility. Before asking how that web shapes health, we need to know what it looks like for a given population: what information and misinformation is present, which sources carry it, and how it travels. This work characterizes communication ecologies, with particular attention to populations that bear the burden of health communication inequalities.
+
+## What circulates, and through which sources
+
+Black communities have been targeted by health misinformation yet remain understudied in the misinformation literature. This work maps the prevalence, topics, and themes of health (mis)information in Black discourse streams, beginning with COVID-19 on Twitter and extending to multi-platform data (Twitter/X, Facebook, Instagram) classified with a human-led, AI-assisted approach. It was supported by a Tech Impact Network Dissertation Fellowship from the UCLA Center for Critical Internet Inquiry and is the focus of my Yerby Fellowship project.
+
+- Croston M., Wang O., Harris J. *A scoping review of literature on health misinformation and Black communities in the United States.* Under review.
+- Croston M. (2025). *Old Frames on New Media: Health Misinformation in Black Digital Communities.* Doctoral dissertation, Washington University in St. Louis.
+- Croston M. (2024). *"Black people cannot get coronavirus" and other myths: A social network analysis of COVID-19 misinformation diffusion on Black Twitter.* Promoting Research in Social Media and Health Symposium.
+
+## How it moves
+
+Misinformation and its corrections do not travel the same paths. This work uses social network analysis to compare how myths and fact-checks diffuse, and examines how health departments' positions in Twitter networks related to the reach of their messages during a public health crisis.
+
+- Croston M., Harris J. (2025). *The spread of fact-checks and the myths they debunk on Twitter: A case study of the graphene oxide myth during the COVID-19 pandemic.* JMIR Preprints. Preprint.
+- Croston M. (2023). *The effects of health departments' ego networks on information diffusion during a public health crisis: Twitter as a case study.* INSNA Sunbelt Conference.
+- Croston M., Harris J. (2022). *Misinformation versus fact-checks: Comparative analysis of COVID-19 vaccine-related retweet networks.* INSNA Sunbelt Conference.
+
+## Beyond cancer and COVID-19
+
+The same approach applies to other health threats. A proposal under review with Harvard's Salata Institute for Climate and Sustainability (co-PI, with K. Viswanath) would map climate-risk communication ecologies in Black communities across urban, suburban, and rural Massachusetts.
