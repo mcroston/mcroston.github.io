@@ -1,0 +1,21 @@
+---
+title: "How people engage with communication ecologies"
+---
+
+::: {.lede}
+Which platforms and sources people use, how they seek and scan for health information, and what reaches them.
+:::
+
+The same ecology does not reach everyone the same way. People differ in which platforms and sources they use, whether they seek health information or encounter it while doing something else, what they attend to, and what they trust. These differences track social position and are the first links in the chain that produces health communication inequalities.
+
+## Platform repertoires and co-use
+
+Platform use is not evenly distributed. Using 2024 national survey data, this work develops an intersectional account of social media platform repertoires and co-use among White, Black, and Hispanic adults in the U.S., stratified by gender, age, and education, with latent class analysis identifying distinct repertoires. Knowing who is where is the basis for understanding inequalities in access and for deciding where health messages need to be placed.
+
+- Croston M. (2026). *Platform repertoires and co-use ecologies: An intersectional account of social media platform use among White, Black, and Hispanic adults in the U.S.* Presented at the INSNA Sunbelt Conference, the International Conference on Computational Social Science, and the Association of Internet Researchers Conference. Manuscript in preparation.
+
+## Measuring exposure
+
+Exposure is the result of seeking and scanning, and it is hard to measure well, particularly among young people. This collaborative work integrates ecological momentary assessment and participatory action research to develop and contextualize measures of youth health information exposure.
+
+- Kikut-Stein A., Mohanty S., Mahtani S., Minsky S., Maldonado-Campos A., Li K., Croston M., Fredericks M., Marte J., Adamic M., Frazier L., Viswanath K. *Are we getting the message? Contextualizing youth health information exposure measurement with ecological momentary assessment and participatory action research.* Journal of Health Communication. In press.

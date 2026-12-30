@@ -2,19 +2,20 @@
 title: "Research"
 ---
 
-I study how communication environments, online and offline, shape health beliefs and behaviors, and how to design communication interventions that work for the people who bear the burden of communication inequalities: unequal access to health information, and unequal capacity to attend to it, trust it, and act on it. Cancer prevention is the substantive anchor for this work, and I take a mixed methods approach.
+I study how communication ecologies shape health, and for whom. People make health decisions within webs of people, environments, and interactions that supply, filter, and lend credibility to information. Those webs differ by social position in ways that produce health communication inequalities: unequal access to health information, and unequal capacity to attend to it, trust it, and act on it. Cancer prevention anchors my current work, which I am now extending across the cancer continuum, and I take a mixed-methods approach.
 
-The work is organized around three connected questions. Each builds on the one before it.
+My research asks four connected questions.
 
 <ol class="research-list">
-  <li><a href="mapping-communication-environments.qmd">Mapping communication environments</a><span>Who is where, what circulates, and how it moves. Platform repertoires across groups; health (mis)information in Black discourse streams; diffusion of misinformation and fact-checks.</span></li>
-  <li><a href="exposure-beliefs-behaviors.qmd">From exposure to beliefs and behaviors</a><span>How source-specific exposure relates to beliefs and behaviors, currently with a focus on vaping, alcohol, and HPV vaccination among U.S. adolescents and young adults.</span></li>
-  <li><a href="designing-interventions.qmd">Designing communication interventions</a><span>Translating insights into tailored, digital-technology-enabled interventions for cancer prevention, and eventually across the cancer care continuum.</span></li>
+  <li><a href="communication-ecologies.qmd">What communication ecologies look like</a><span>What health information and misinformation circulates, through which sources, and how it moves. Health (mis)information in Black discourse streams; diffusion of misinformation and its corrections; health departments' network positions.</span></li>
+  <li><a href="engagement.qmd">How people engage with them</a><span>Which platforms different groups use and in what combinations; how people seek, scan, and encounter health information; how to measure exposure well.</span></li>
+  <li><a href="knowledge-beliefs-behaviors.qmd">How the two together shape health knowledge, beliefs, and behaviors</a><span>Currently substance use and other cancer-related behaviors among U.S. adolescents and young adults: vaping, alcohol, and HPV vaccination.</span></li>
+  <li><a href="interventions.qmd">How digital communication interventions can better achieve their goals</a><span>What platform-level corrections such as fact-checking accomplish, and the next stage: interventions for cancer prevention and across the cancer continuum.</span></li>
 </ol>
 
 ## Methods
 
-Social network analysis; structural equation modeling; multilevel and longitudinal modeling; content analysis, including human-led, AI-supported coding of large social media datasets; survey and interview instrument development. I work primarily in R.
+Social network analysis; structural equation modeling; latent class analysis; content analysis, including AI-assisted classification of large social media datasets; survey and interview instrument development. I work primarily in R.
 
 ## Collaboration
 

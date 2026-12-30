@@ -19,19 +19,20 @@ about:
 ---
 
 ::: {.lead}
-I am a Yerby Postdoctoral Fellow at the Harvard T.H. Chan School of Public Health and a Research Fellow in Dr. K. Viswanath's lab at Dana-Farber Cancer Institute. I study how communication environments, online and offline, shape health beliefs and behaviors, and how to design communication interventions that work for the people who bear the burden of communication inequalities.
+I am a Yerby Postdoctoral Fellow at the Harvard T.H. Chan School of Public Health and a Research Fellow in Dr. K. Viswanath's lab at Dana-Farber Cancer Institute. I study how communication ecologies shape health, and for whom.
 :::
 
-My research asks three connected questions: what health information circulates, how it moves, and who it reaches; how exposure shapes beliefs and behaviors, currently with a focus on substance use and other cancer-related behaviors among adolescents and young adults; and how those insights can be translated into digital-technology-enabled interventions for cancer prevention, with the longer-term aim of extending this work across the cancer care continuum. I take a mixed methods approach, and my work sits at the intersection of health communication and health equity.
+People make health decisions within webs of people, environments, and interactions that supply, filter, and lend credibility to information, and those webs differ by social position in ways that produce health communication inequalities. My research asks what these ecologies look like, how people engage with them, how the two together shape health knowledge, beliefs, and behaviors, and how digital communication interventions can better achieve their goals. Cancer prevention anchors my current work, which I am now extending across the cancer continuum. I take a mixed-methods approach, and my work sits at the intersection of health communication and health equity.
 
 I earned my PhD in Public Health Sciences from Washington University in St. Louis (2025) after a decade in public health practice at CDC and the Georgia Department of Community Health.
 
 ## Research
 
 <ol class="research-list">
-  <li><a href="research/mapping-communication-environments.qmd">Mapping communication environments</a><span>Who is where, what circulates, and how it moves</span></li>
-  <li><a href="research/exposure-beliefs-behaviors.qmd">From exposure to beliefs and behaviors</a><span>Substance use and other cancer-related behaviors among adolescents and young adults</span></li>
-  <li><a href="research/designing-interventions.qmd">Designing communication interventions</a><span>Digital-technology-enabled interventions for cancer prevention</span></li>
+  <li><a href="research/communication-ecologies.qmd">What communication ecologies look like</a><span>The people, environments, and interactions that supply, filter, and lend credibility to health information</span></li>
+  <li><a href="research/engagement.qmd">How people engage with them</a><span>Platform repertoires and co-use; seeking, scanning, and exposure</span></li>
+  <li><a href="research/knowledge-beliefs-behaviors.qmd">How the two shape health knowledge, beliefs, and behaviors</a><span>Currently substance use and other cancer-related behaviors among adolescents and young adults</span></li>
+  <li><a href="research/interventions.qmd">How digital communication interventions can better achieve their goals</a><span>Platform-level correction; interventions for cancer prevention</span></li>
 </ol>
 
 ## Education
